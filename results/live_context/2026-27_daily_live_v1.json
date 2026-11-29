@@ -2,39 +2,39 @@
   "schemaVersion": 1,
   "season": "2026-27",
   "seasonType": "Regular Season",
-  "gameDate": "2026-11-28",
-  "issuedAt": "2026-11-28T09:01:31.878646+00:00",
-  "expiresAt": "2026-11-29T09:01:31.878646+00:00",
-  "contextDigest": "4234a03f3284f6d844548f5740eb487d9243ef5efe3364ff672fd73e01782230",
+  "gameDate": "2026-11-29",
+  "issuedAt": "2026-11-29T09:06:08.892963+00:00",
+  "expiresAt": "2026-11-30T09:06:08.892963+00:00",
+  "contextDigest": "07bca031151abf798060b0dfe7a7d4ba29f83714d5dafa69de40a8f89cef3ccf",
   "gameIds": [
-    "0022600297",
-    "0022600298",
-    "0022600299",
-    "0022600300"
+    "0022600305",
+    "0022600302",
+    "0022600303",
+    "0022600304"
   ],
-  "scheduledGames": 5,
-  "deferredGames": 1,
+  "scheduledGames": 10,
+  "deferredGames": 6,
   "rosterTeamsVerified": 0,
   "rosterTeamsUnavailable": 8,
   "pendingIdentities": 0,
   "summaryInspections": [
     {
-      "gameId": "0022600297",
+      "gameId": "0022600305",
       "status": "unavailable",
       "errorType": "ValueError"
     },
     {
-      "gameId": "0022600298",
+      "gameId": "0022600302",
       "status": "unavailable",
       "errorType": "ValueError"
     },
     {
-      "gameId": "0022600299",
+      "gameId": "0022600303",
       "status": "unavailable",
       "errorType": "ValueError"
     },
     {
-      "gameId": "0022600300",
+      "gameId": "0022600304",
       "status": "unavailable",
       "errorType": "ValueError"
     }

@@ -3,8 +3,8 @@
   "season": "2026-27",
   "seasonType": "Regular Season",
   "scope": "prior-results-cross-check",
-  "completeThrough": "2026-11-27",
-  "checkedAt": "2026-11-28T09:01:31.375795+00:00",
+  "completeThrough": "2026-11-28",
+  "checkedAt": "2026-11-29T09:06:07.746949+00:00",
   "checkedDays": [
     "2026-09-30",
     "2026-10-01",
@@ -64,7 +64,8 @@
     "2026-11-24",
     "2026-11-25",
     "2026-11-26",
-    "2026-11-27"
+    "2026-11-27",
+    "2026-11-28"
   ],
   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard",
   "games": [
@@ -2877,6 +2878,56 @@
       "espnEventId": "401910045",
       "homeScore": 107,
       "awayScore": 123
+    },
+    {
+      "season": "2026-27",
+      "gameId": "0022600297",
+      "gameDate": "2026-11-28",
+      "homeTeamId": 1610612764,
+      "awayTeamId": 1610612753,
+      "espnEventId": "401910046",
+      "homeScore": 91,
+      "awayScore": 116
+    },
+    {
+      "season": "2026-27",
+      "gameId": "0022600298",
+      "gameDate": "2026-11-28",
+      "homeTeamId": 1610612766,
+      "awayTeamId": 1610612751,
+      "espnEventId": "401910047",
+      "homeScore": 116,
+      "awayScore": 118
+    },
+    {
+      "season": "2026-27",
+      "gameId": "0022600299",
+      "gameDate": "2026-11-28",
+      "homeTeamId": 1610612741,
+      "awayTeamId": 1610612754,
+      "espnEventId": "401910048",
+      "homeScore": 108,
+      "awayScore": 107
+    },
+    {
+      "season": "2026-27",
+      "gameId": "0022600300",
+      "gameDate": "2026-11-28",
+      "homeTeamId": 1610612749,
+      "awayTeamId": 1610612760,
+      "espnEventId": "401910049",
+      "homeScore": 119,
+      "awayScore": 111
+    },
+    {
+      "season": "2026-27",
+      "gameId": "0022600301",
+      "gameDate": "2026-11-28",
+      "homeTeamId": 1610612745,
+      "awayTeamId": 1610612755,
+      "espnEventId": "401910050",
+      "homeScore": 131,
+      "awayScore": 93
     }
   ]
 }
