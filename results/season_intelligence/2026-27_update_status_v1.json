@@ -1,26 +1,26 @@
 {
   "season": "2026-27",
-  "checkedAt": "2026-11-29T09:05:26.585112+00:00",
+  "checkedAt": "2026-11-30T09:12:39.562805+00:00",
   "sourceError": null,
   "pipelines": {
     "teams": {
       "status": "success",
-      "checkedAt": "2026-11-29T09:05:26.585112+00:00",
-      "lastSuccessfulCheckAt": "2026-11-29T09:05:26.585112+00:00",
-      "gamesThrough": "2026-11-28",
-      "processedGames": 286,
-      "completedGames": 286,
+      "checkedAt": "2026-11-30T09:12:39.562805+00:00",
+      "lastSuccessfulCheckAt": "2026-11-30T09:12:39.562805+00:00",
+      "gamesThrough": "2026-11-29",
+      "processedGames": 296,
+      "completedGames": 296,
       "pendingGameIds": [],
       "failures": [],
       "error": null
     },
     "players": {
       "status": "success",
-      "checkedAt": "2026-11-29T09:05:26.585112+00:00",
-      "lastSuccessfulCheckAt": "2026-11-29T09:05:26.585112+00:00",
-      "gamesThrough": "2026-11-28",
-      "processedGames": 286,
-      "completedGames": 286,
+      "checkedAt": "2026-11-30T09:12:39.562805+00:00",
+      "lastSuccessfulCheckAt": "2026-11-30T09:12:39.562805+00:00",
+      "gamesThrough": "2026-11-29",
+      "processedGames": 296,
+      "completedGames": 296,
       "pendingGameIds": [],
       "failures": [],
       "error": null
