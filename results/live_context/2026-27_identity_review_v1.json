@@ -1,18 +1,28 @@
 {
   "schemaVersion": 1,
   "season": "2026-27",
-  "gameDate": "2026-12-04",
-  "checkedAt": "2026-12-04T09:00:49.559806+00:00",
+  "gameDate": "2026-12-06",
+  "checkedAt": "2026-12-06T09:00:42.953407+00:00",
   "scope": "nightly-summary-roster-review-not-full-game-coverage",
   "pending": [],
   "games": [
     {
-      "gameId": "0022601202",
+      "gameId": "0022601205",
       "status": "unavailable",
       "errorType": "ValueError"
     },
     {
-      "gameId": "0022601203",
+      "gameId": "0022601206",
+      "status": "unavailable",
+      "errorType": "ValueError"
+    },
+    {
+      "gameId": "0022601207",
+      "status": "unavailable",
+      "errorType": "ValueError"
+    },
+    {
+      "gameId": "0022601208",
       "status": "unavailable",
       "errorType": "ValueError"
     }

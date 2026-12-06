@@ -2,34 +2,62 @@
   "schemaVersion": 1,
   "season": "2026-27",
   "seasonType": "Regular Season",
-  "gameDate": "2026-12-04",
-  "checkedAt": "2026-12-04T09:00:49.559806+00:00",
+  "gameDate": "2026-12-06",
+  "checkedAt": "2026-12-06T09:00:42.953407+00:00",
   "source": "NBA CommonTeamRoster",
   "teams": [
     {
-      "teamId": 1610612737,
-      "source": "https://stats.nba.com/stats/commonteamroster?TeamID=1610612737&Season=2026-27&LeagueID=00",
+      "teamId": 1610612739,
+      "source": "https://stats.nba.com/stats/commonteamroster?TeamID=1610612739&Season=2026-27&LeagueID=00",
       "status": "unavailable",
       "players": [],
       "errorType": "TimeoutError"
     },
     {
-      "teamId": 1610612742,
-      "source": "https://stats.nba.com/stats/commonteamroster?TeamID=1610612742&Season=2026-27&LeagueID=00",
+      "teamId": 1610612745,
+      "source": "https://stats.nba.com/stats/commonteamroster?TeamID=1610612745&Season=2026-27&LeagueID=00",
       "status": "unavailable",
       "players": [],
       "errorType": "TimeoutError"
     },
     {
-      "teamId": 1610612755,
-      "source": "https://stats.nba.com/stats/commonteamroster?TeamID=1610612755&Season=2026-27&LeagueID=00",
+      "teamId": 1610612749,
+      "source": "https://stats.nba.com/stats/commonteamroster?TeamID=1610612749&Season=2026-27&LeagueID=00",
       "status": "unavailable",
       "players": [],
       "errorType": "TimeoutError"
     },
     {
-      "teamId": 1610612759,
-      "source": "https://stats.nba.com/stats/commonteamroster?TeamID=1610612759&Season=2026-27&LeagueID=00",
+      "teamId": 1610612752,
+      "source": "https://stats.nba.com/stats/commonteamroster?TeamID=1610612752&Season=2026-27&LeagueID=00",
+      "status": "unavailable",
+      "players": [],
+      "errorType": "TimeoutError"
+    },
+    {
+      "teamId": 1610612753,
+      "source": "https://stats.nba.com/stats/commonteamroster?TeamID=1610612753&Season=2026-27&LeagueID=00",
+      "status": "unavailable",
+      "players": [],
+      "errorType": "TimeoutError"
+    },
+    {
+      "teamId": 1610612756,
+      "source": "https://stats.nba.com/stats/commonteamroster?TeamID=1610612756&Season=2026-27&LeagueID=00",
+      "status": "unavailable",
+      "players": [],
+      "errorType": "TimeoutError"
+    },
+    {
+      "teamId": 1610612762,
+      "source": "https://stats.nba.com/stats/commonteamroster?TeamID=1610612762&Season=2026-27&LeagueID=00",
+      "status": "unavailable",
+      "players": [],
+      "errorType": "TimeoutError"
+    },
+    {
+      "teamId": 1610612764,
+      "source": "https://stats.nba.com/stats/commonteamroster?TeamID=1610612764&Season=2026-27&LeagueID=00",
       "status": "unavailable",
       "players": [],
       "errorType": "TimeoutError"
