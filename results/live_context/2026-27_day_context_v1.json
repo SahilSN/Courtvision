@@ -2,50 +2,9 @@
   "schemaVersion": 1,
   "season": "2026-27",
   "seasonType": "Regular Season",
-  "gameDate": "2026-12-08",
-  "completeThrough": "2026-12-07",
-  "checkedAt": "2026-12-08T09:00:50.833673+00:00",
-  "coverageCheckedAt": "2026-12-08T09:00:50.453421+00:00",
-  "games": [
-    {
-      "season": "2026-27",
-      "gameDate": "2026-12-08",
-      "gameId": "0022601229",
-      "homeTeamId": 1610612737,
-      "awayTeamId": 1610612738,
-      "espnEventId": "401937079",
-      "scheduledAt": "2026-12-09T00:00:00+00:00",
-      "pregameContext": {
-        "homeTeamId": 1610612737,
-        "awayTeamId": 1610612738,
-        "homePreGameWins": 14,
-        "homePreGameLosses": 8,
-        "homePreGameWinPct": 0.625,
-        "awayPreGameWins": 15,
-        "awayPreGameLosses": 8,
-        "awayPreGameWinPct": 0.64,
-        "strengthDifference": -0.015000000000000013
-      }
-    },
-    {
-      "season": "2026-27",
-      "gameDate": "2026-12-08",
-      "gameId": "0022601230",
-      "homeTeamId": 1610612763,
-      "awayTeamId": 1610612759,
-      "espnEventId": "401937080",
-      "scheduledAt": "2026-12-09T02:30:00+00:00",
-      "pregameContext": {
-        "homeTeamId": 1610612763,
-        "awayTeamId": 1610612759,
-        "homePreGameWins": 16,
-        "homePreGameLosses": 8,
-        "homePreGameWinPct": 0.6538461538461539,
-        "awayPreGameWins": 19,
-        "awayPreGameLosses": 5,
-        "awayPreGameWinPct": 0.7692307692307693,
-        "strengthDifference": -0.11538461538461542
-      }
-    }
-  ]
+  "gameDate": "2026-12-09",
+  "completeThrough": "2026-12-08",
+  "checkedAt": "2026-12-09T09:22:23.098336+00:00",
+  "coverageCheckedAt": "2026-12-09T09:22:22.778072+00:00",
+  "games": []
 }

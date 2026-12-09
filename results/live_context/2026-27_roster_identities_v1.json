@@ -2,38 +2,9 @@
   "schemaVersion": 1,
   "season": "2026-27",
   "seasonType": "Regular Season",
-  "gameDate": "2026-12-08",
-  "checkedAt": "2026-12-08T09:00:50.842923+00:00",
+  "gameDate": "2026-12-09",
+  "checkedAt": "2026-12-09T09:22:23.104441+00:00",
   "source": "NBA CommonTeamRoster",
-  "teams": [
-    {
-      "teamId": 1610612737,
-      "source": "https://stats.nba.com/stats/commonteamroster?TeamID=1610612737&Season=2026-27&LeagueID=00",
-      "status": "unavailable",
-      "players": [],
-      "errorType": "TimeoutError"
-    },
-    {
-      "teamId": 1610612738,
-      "source": "https://stats.nba.com/stats/commonteamroster?TeamID=1610612738&Season=2026-27&LeagueID=00",
-      "status": "unavailable",
-      "players": [],
-      "errorType": "TimeoutError"
-    },
-    {
-      "teamId": 1610612759,
-      "source": "https://stats.nba.com/stats/commonteamroster?TeamID=1610612759&Season=2026-27&LeagueID=00",
-      "status": "unavailable",
-      "players": [],
-      "errorType": "TimeoutError"
-    },
-    {
-      "teamId": 1610612763,
-      "source": "https://stats.nba.com/stats/commonteamroster?TeamID=1610612763&Season=2026-27&LeagueID=00",
-      "status": "unavailable",
-      "players": [],
-      "errorType": "TimeoutError"
-    }
-  ],
+  "teams": [],
   "profiles": []
 }
