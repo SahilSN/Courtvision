@@ -3,8 +3,8 @@
   "season": "2026-27",
   "seasonType": "Regular Season",
   "scope": "prior-results-cross-check",
-  "completeThrough": "2026-12-08",
-  "checkedAt": "2026-12-09T09:22:22.778072+00:00",
+  "completeThrough": "2026-12-09",
+  "checkedAt": "2026-12-10T09:00:34.170445+00:00",
   "checkedDays": [
     "2026-09-30",
     "2026-10-01",
@@ -75,7 +75,8 @@
     "2026-12-05",
     "2026-12-06",
     "2026-12-07",
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-09"
   ],
   "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard",
   "games": [
