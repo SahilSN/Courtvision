@@ -1,28 +1,45 @@
 {
   "season": "2026-27",
-  "checkedAt": "2026-12-17T09:00:10.338654+00:00",
+  "checkedAt": "2026-12-18T09:58:13.836499+00:00",
   "sourceError": null,
   "pipelines": {
     "teams": {
       "status": "success",
-      "checkedAt": "2026-12-17T09:00:10.338654+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T09:00:10.338654+00:00",
-      "gamesThrough": "2026-12-16",
-      "processedGames": 395,
-      "completedGames": 395,
+      "checkedAt": "2026-12-18T09:58:13.836499+00:00",
+      "lastSuccessfulCheckAt": "2026-12-18T09:58:13.836499+00:00",
+      "gamesThrough": "2026-12-17",
+      "processedGames": 398,
+      "completedGames": 398,
       "pendingGameIds": [],
       "failures": [],
       "error": null
     },
     "players": {
-      "status": "success",
-      "checkedAt": "2026-12-17T09:00:10.338654+00:00",
+      "status": "partial",
+      "checkedAt": "2026-12-18T09:58:13.836499+00:00",
       "lastSuccessfulCheckAt": "2026-12-17T09:00:10.338654+00:00",
       "gamesThrough": "2026-12-16",
       "processedGames": 395,
-      "completedGames": 395,
-      "pendingGameIds": [],
-      "failures": [],
+      "completedGames": 398,
+      "pendingGameIds": [
+        "0022600381",
+        "0022600382",
+        "0022600383"
+      ],
+      "failures": [
+        {
+          "gameId": "0022600381",
+          "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        },
+        {
+          "gameId": "0022600382",
+          "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        },
+        {
+          "gameId": "0022600383",
+          "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        }
+      ],
       "error": null
     }
   }
