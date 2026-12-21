@@ -1,45 +1,46 @@
 {
   "season": "2026-27",
-  "checkedAt": "2026-12-19T09:20:43.167938+00:00",
+  "checkedAt": "2026-12-21T09:17:00.675200+00:00",
   "sourceError": null,
   "pipelines": {
     "teams": {
       "status": "success",
-      "checkedAt": "2026-12-19T09:20:43.167938+00:00",
-      "lastSuccessfulCheckAt": "2026-12-19T09:20:43.167938+00:00",
-      "gamesThrough": "2026-12-18",
-      "processedGames": 410,
-      "completedGames": 410,
+      "checkedAt": "2026-12-21T09:17:00.675200+00:00",
+      "lastSuccessfulCheckAt": "2026-12-21T09:17:00.675200+00:00",
+      "gamesThrough": "2026-12-20",
+      "processedGames": 424,
+      "completedGames": 424,
       "pendingGameIds": [],
       "failures": [],
       "error": null
     },
     "players": {
-      "status": "failed",
-      "checkedAt": "2026-12-19T09:20:43.167938+00:00",
-      "lastSuccessfulCheckAt": "2026-12-17T09:00:10.338654+00:00",
-      "gamesThrough": "2026-12-16",
-      "processedGames": 395,
-      "completedGames": 410,
+      "status": "partial",
+      "checkedAt": "2026-12-21T09:17:00.675200+00:00",
+      "lastSuccessfulCheckAt": "2026-12-17T09:00:10.216501+00:00",
+      "gamesThrough": "2026-12-20",
+      "processedGames": 421,
+      "completedGames": 424,
       "pendingGameIds": [
-        "0022600381",
-        "0022600382",
-        "0022600383",
         "0022600384",
         "0022600385",
-        "0022600386",
-        "0022600387",
-        "0022600388",
-        "0022600389",
-        "0022600390",
-        "0022600391",
-        "0022600392",
-        "0022600393",
-        "0022600394",
-        "0022600395"
+        "0022600387"
       ],
-      "failures": [],
-      "error": "Possessions are required for candidate comparison."
+      "failures": [
+        {
+          "gameId": "0022600384",
+          "error": "HTTPSConnectionPool(host='stats.nba.com', port=443): Read timed out. (read timeout=60)"
+        },
+        {
+          "gameId": "0022600385",
+          "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        },
+        {
+          "gameId": "0022600387",
+          "error": "HTTPSConnectionPool(host='stats.nba.com', port=443): Read timed out. (read timeout=60)"
+        }
+      ],
+      "error": null
     }
   }
 }
